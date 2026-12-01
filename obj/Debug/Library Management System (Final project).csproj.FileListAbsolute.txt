@@ -72,3 +72,35 @@ G:\My Drive\Student\CSE 24.3F\Final Project\Library Management System\obj\Debug\
 G:\My Drive\Student\CSE 24.3F\Final Project\Library Management System\obj\Debug\Library Management System (Final project).csproj.CoreCompileInputs.cache
 G:\My Drive\Student\CSE 24.3F\Final Project\Library Management System\obj\Debug\Library Management System (Final project).exe
 G:\My Drive\Student\CSE 24.3F\Final Project\Library Management System\obj\Debug\Library Management System (Final project).pdb
+C:\Users\null\Documents\MEGA downloads\Library Management System\obj\Debug\Library Management System (Final project).csproj.AssemblyReference.cache
+C:\Users\null\Documents\MEGA downloads\Library Management System\obj\Debug\Library_Management_System__Final_project_.frm_addAcc.resources
+C:\Users\null\Documents\MEGA downloads\Library Management System\obj\Debug\Library_Management_System__Final_project_.frm_addAuthor.resources
+C:\Users\null\Documents\MEGA downloads\Library Management System\obj\Debug\Library_Management_System__Final_project_.frm_addBook.resources
+C:\Users\null\Documents\MEGA downloads\Library Management System\obj\Debug\Library_Management_System__Final_project_.frm_author.resources
+C:\Users\null\Documents\MEGA downloads\Library Management System\obj\Debug\Library_Management_System__Final_project_.frm_bookDetails.resources
+C:\Users\null\Documents\MEGA downloads\Library Management System\obj\Debug\Library_Management_System__Final_project_.frm_cardPay.resources
+C:\Users\null\Documents\MEGA downloads\Library Management System\obj\Debug\Library_Management_System__Final_project_.frm_deleteAcc.resources
+C:\Users\null\Documents\MEGA downloads\Library Management System\obj\Debug\Library_Management_System__Final_project_.frm_deleteAuthor.resources
+C:\Users\null\Documents\MEGA downloads\Library Management System\obj\Debug\Library_Management_System__Final_project_.frm_deleteBook.resources
+C:\Users\null\Documents\MEGA downloads\Library Management System\obj\Debug\Library_Management_System__Final_project_.frm_fines.resources
+C:\Users\null\Documents\MEGA downloads\Library Management System\obj\Debug\Library_Management_System__Final_project_.frm_help.resources
+C:\Users\null\Documents\MEGA downloads\Library Management System\obj\Debug\Library_Management_System__Final_project_.frm_inventory.resources
+C:\Users\null\Documents\MEGA downloads\Library Management System\obj\Debug\Library_Management_System__Final_project_.frm_membership.resources
+C:\Users\null\Documents\MEGA downloads\Library Management System\obj\Debug\Library_Management_System__Final_project_.frm_myAcc.resources
+C:\Users\null\Documents\MEGA downloads\Library Management System\obj\Debug\Library_Management_System__Final_project_.frm_myReservations.resources
+C:\Users\null\Documents\MEGA downloads\Library Management System\obj\Debug\Library_Management_System__Final_project_.frm_reservations.resources
+C:\Users\null\Documents\MEGA downloads\Library Management System\obj\Debug\Library_Management_System__Final_project_.frm_reserve.resources
+C:\Users\null\Documents\MEGA downloads\Library Management System\obj\Debug\Library_Management_System__Final_project_.frm_searchBooks.resources
+C:\Users\null\Documents\MEGA downloads\Library Management System\obj\Debug\Library_Management_System__Final_project_.frm_login.resources
+C:\Users\null\Documents\MEGA downloads\Library Management System\obj\Debug\Library_Management_System__Final_project_.frm_accType.resources
+C:\Users\null\Documents\MEGA downloads\Library Management System\obj\Debug\Library_Management_System__Final_project_.frm_home.resources
+C:\Users\null\Documents\MEGA downloads\Library Management System\obj\Debug\Library_Management_System__Final_project_.frm_admin.resources
+C:\Users\null\Documents\MEGA downloads\Library Management System\obj\Debug\Library_Management_System__Final_project_.Properties.Resources.resources
+C:\Users\null\Documents\MEGA downloads\Library Management System\obj\Debug\Library_Management_System__Final_project_.frm_reg.resources
+C:\Users\null\Documents\MEGA downloads\Library Management System\obj\Debug\Library_Management_System__Final_project_.frm_updateAccount.resources
+C:\Users\null\Documents\MEGA downloads\Library Management System\obj\Debug\Library_Management_System__Final_project_.frm_updateAuthor.resources
+C:\Users\null\Documents\MEGA downloads\Library Management System\obj\Debug\Library_Management_System__Final_project_.frm_updateBook.resources
+C:\Users\null\Documents\MEGA downloads\Library Management System\obj\Debug\Library Management System (Final project).csproj.GenerateResource.cache
+C:\Users\null\Documents\MEGA downloads\Library Management System\obj\Debug\Library Management System (Final project).csproj.CoreCompileInputs.cache
+C:\Users\null\Documents\MEGA downloads\Library Management System\obj\Debug\Library Management System (Final project).exe
+C:\Users\null\Documents\MEGA downloads\Library Management System\obj\Debug\Library Management System (Final project).pdb

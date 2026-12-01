@@ -25,7 +25,7 @@ namespace Library_Management_System__Final_project_
             this.bId = bId;
         }
 
-        private void frm_author_Load(object sender, EventArgs e)
+        private async void frm_author_Load(object sender, EventArgs e)
         {
             string connString = SessionData.connString;
             SqlConnection conn = new SqlConnection(connString);
@@ -44,7 +44,7 @@ namespace Library_Management_System__Final_project_
 
             if (dt.Rows[0]["aPic"].ToString() != "")
             {
-                SetPictureBoxImageAsync(pb_author, dt.Rows[0]["aPic"].ToString());
+                await SetPictureBoxImageAsync(pb_author, dt.Rows[0]["aPic"].ToString());
             }
 
             string query2 = "SELECT bookId, name FROM Books WHERE authorId = @aId";
