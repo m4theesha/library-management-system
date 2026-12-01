@@ -1,0 +1,609 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{64C2E0BB-0E45-4880-B188-82C964AC7A09}|Library Management System (Final project).csproj|g:\\my drive\\student\\cse 24.3f\\final project\\library management system\\home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{64C2E0BB-0E45-4880-B188-82C964AC7A09}|Library Management System (Final project).csproj|solutionrelative:home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64C2E0BB-0E45-4880-B188-82C964AC7A09}|Library Management System (Final project).csproj|G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\signin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{64C2E0BB-0E45-4880-B188-82C964AC7A09}|Library Management System (Final project).csproj|solutionrelative:signin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64C2E0BB-0E45-4880-B188-82C964AC7A09}|Library Management System (Final project).csproj|G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{64C2E0BB-0E45-4880-B188-82C964AC7A09}|Library Management System (Final project).csproj|solutionrelative:author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64C2E0BB-0E45-4880-B188-82C964AC7A09}|Library Management System (Final project).csproj|G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\addaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64C2E0BB-0E45-4880-B188-82C964AC7A09}|Library Management System (Final project).csproj|solutionrelative:addaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64C2E0BB-0E45-4880-B188-82C964AC7A09}|Library Management System (Final project).csproj|G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\addaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{64C2E0BB-0E45-4880-B188-82C964AC7A09}|Library Management System (Final project).csproj|solutionrelative:addaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64C2E0BB-0E45-4880-B188-82C964AC7A09}|Library Management System (Final project).csproj|G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\bookdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{64C2E0BB-0E45-4880-B188-82C964AC7A09}|Library Management System (Final project).csproj|solutionrelative:bookdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64C2E0BB-0E45-4880-B188-82C964AC7A09}|Library Management System (Final project).csproj|G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\addbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{64C2E0BB-0E45-4880-B188-82C964AC7A09}|Library Management System (Final project).csproj|solutionrelative:addbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64C2E0BB-0E45-4880-B188-82C964AC7A09}|Library Management System (Final project).csproj|G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\addauthor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{64C2E0BB-0E45-4880-B188-82C964AC7A09}|Library Management System (Final project).csproj|solutionrelative:addauthor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64C2E0BB-0E45-4880-B188-82C964AC7A09}|Library Management System (Final project).csproj|G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64C2E0BB-0E45-4880-B188-82C964AC7A09}|Library Management System (Final project).csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64C2E0BB-0E45-4880-B188-82C964AC7A09}|Library Management System (Final project).csproj|G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\membership.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{64C2E0BB-0E45-4880-B188-82C964AC7A09}|Library Management System (Final project).csproj|solutionrelative:membership.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64C2E0BB-0E45-4880-B188-82C964AC7A09}|Library Management System (Final project).csproj|G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\signup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64C2E0BB-0E45-4880-B188-82C964AC7A09}|Library Management System (Final project).csproj|solutionrelative:signup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64C2E0BB-0E45-4880-B188-82C964AC7A09}|Library Management System (Final project).csproj|G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\updateaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{64C2E0BB-0E45-4880-B188-82C964AC7A09}|Library Management System (Final project).csproj|solutionrelative:updateaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64C2E0BB-0E45-4880-B188-82C964AC7A09}|Library Management System (Final project).csproj|G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\signup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{64C2E0BB-0E45-4880-B188-82C964AC7A09}|Library Management System (Final project).csproj|solutionrelative:signup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64C2E0BB-0E45-4880-B188-82C964AC7A09}|Library Management System (Final project).csproj|G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\updateaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64C2E0BB-0E45-4880-B188-82C964AC7A09}|Library Management System (Final project).csproj|solutionrelative:updateaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64C2E0BB-0E45-4880-B188-82C964AC7A09}|Library Management System (Final project).csproj|G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\updateauthor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{64C2E0BB-0E45-4880-B188-82C964AC7A09}|Library Management System (Final project).csproj|solutionrelative:updateauthor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64C2E0BB-0E45-4880-B188-82C964AC7A09}|Library Management System (Final project).csproj|G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\updatebook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{64C2E0BB-0E45-4880-B188-82C964AC7A09}|Library Management System (Final project).csproj|solutionrelative:updatebook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64C2E0BB-0E45-4880-B188-82C964AC7A09}|Library Management System (Final project).csproj|G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\fines.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{64C2E0BB-0E45-4880-B188-82C964AC7A09}|Library Management System (Final project).csproj|solutionrelative:fines.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64C2E0BB-0E45-4880-B188-82C964AC7A09}|Library Management System (Final project).csproj|G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\addauthor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64C2E0BB-0E45-4880-B188-82C964AC7A09}|Library Management System (Final project).csproj|solutionrelative:addauthor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64C2E0BB-0E45-4880-B188-82C964AC7A09}|Library Management System (Final project).csproj|G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\deleteaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{64C2E0BB-0E45-4880-B188-82C964AC7A09}|Library Management System (Final project).csproj|solutionrelative:deleteaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64C2E0BB-0E45-4880-B188-82C964AC7A09}|Library Management System (Final project).csproj|G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\signin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64C2E0BB-0E45-4880-B188-82C964AC7A09}|Library Management System (Final project).csproj|solutionrelative:signin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64C2E0BB-0E45-4880-B188-82C964AC7A09}|Library Management System (Final project).csproj|G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\reserve.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64C2E0BB-0E45-4880-B188-82C964AC7A09}|Library Management System (Final project).csproj|solutionrelative:reserve.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64C2E0BB-0E45-4880-B188-82C964AC7A09}|Library Management System (Final project).csproj|G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\reserve.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{64C2E0BB-0E45-4880-B188-82C964AC7A09}|Library Management System (Final project).csproj|solutionrelative:reserve.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64C2E0BB-0E45-4880-B188-82C964AC7A09}|Library Management System (Final project).csproj|G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\myacc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64C2E0BB-0E45-4880-B188-82C964AC7A09}|Library Management System (Final project).csproj|solutionrelative:myacc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64C2E0BB-0E45-4880-B188-82C964AC7A09}|Library Management System (Final project).csproj|G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\myacc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{64C2E0BB-0E45-4880-B188-82C964AC7A09}|Library Management System (Final project).csproj|solutionrelative:myacc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64C2E0BB-0E45-4880-B188-82C964AC7A09}|Library Management System (Final project).csproj|G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\inventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{64C2E0BB-0E45-4880-B188-82C964AC7A09}|Library Management System (Final project).csproj|solutionrelative:inventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64C2E0BB-0E45-4880-B188-82C964AC7A09}|Library Management System (Final project).csproj|G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\help.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{64C2E0BB-0E45-4880-B188-82C964AC7A09}|Library Management System (Final project).csproj|solutionrelative:help.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64C2E0BB-0E45-4880-B188-82C964AC7A09}|Library Management System (Final project).csproj|G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\deletebook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{64C2E0BB-0E45-4880-B188-82C964AC7A09}|Library Management System (Final project).csproj|solutionrelative:deletebook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64C2E0BB-0E45-4880-B188-82C964AC7A09}|Library Management System (Final project).csproj|G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\deleteauthor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{64C2E0BB-0E45-4880-B188-82C964AC7A09}|Library Management System (Final project).csproj|solutionrelative:deleteauthor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64C2E0BB-0E45-4880-B188-82C964AC7A09}|Library Management System (Final project).csproj|G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\deleteauthor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64C2E0BB-0E45-4880-B188-82C964AC7A09}|Library Management System (Final project).csproj|solutionrelative:deleteauthor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64C2E0BB-0E45-4880-B188-82C964AC7A09}|Library Management System (Final project).csproj|G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\deleteaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64C2E0BB-0E45-4880-B188-82C964AC7A09}|Library Management System (Final project).csproj|solutionrelative:deleteaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64C2E0BB-0E45-4880-B188-82C964AC7A09}|Library Management System (Final project).csproj|G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\addbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64C2E0BB-0E45-4880-B188-82C964AC7A09}|Library Management System (Final project).csproj|solutionrelative:addbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64C2E0BB-0E45-4880-B188-82C964AC7A09}|Library Management System (Final project).csproj|G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\fines.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64C2E0BB-0E45-4880-B188-82C964AC7A09}|Library Management System (Final project).csproj|solutionrelative:fines.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64C2E0BB-0E45-4880-B188-82C964AC7A09}|Library Management System (Final project).csproj|G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\cardpay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{64C2E0BB-0E45-4880-B188-82C964AC7A09}|Library Management System (Final project).csproj|solutionrelative:cardpay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64C2E0BB-0E45-4880-B188-82C964AC7A09}|Library Management System (Final project).csproj|G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\cardpay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64C2E0BB-0E45-4880-B188-82C964AC7A09}|Library Management System (Final project).csproj|solutionrelative:cardpay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64C2E0BB-0E45-4880-B188-82C964AC7A09}|Library Management System (Final project).csproj|G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\myreservations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64C2E0BB-0E45-4880-B188-82C964AC7A09}|Library Management System (Final project).csproj|solutionrelative:myreservations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64C2E0BB-0E45-4880-B188-82C964AC7A09}|Library Management System (Final project).csproj|G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{64C2E0BB-0E45-4880-B188-82C964AC7A09}|Library Management System (Final project).csproj|solutionrelative:admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64C2E0BB-0E45-4880-B188-82C964AC7A09}|Library Management System (Final project).csproj|G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\acctype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{64C2E0BB-0E45-4880-B188-82C964AC7A09}|Library Management System (Final project).csproj|solutionrelative:acctype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64C2E0BB-0E45-4880-B188-82C964AC7A09}|Library Management System (Final project).csproj|G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64C2E0BB-0E45-4880-B188-82C964AC7A09}|Library Management System (Final project).csproj|solutionrelative:home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64C2E0BB-0E45-4880-B188-82C964AC7A09}|Library Management System (Final project).csproj|G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\myreservations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{64C2E0BB-0E45-4880-B188-82C964AC7A09}|Library Management System (Final project).csproj|solutionrelative:myreservations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T14:49:17.578Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AddAccount.cs [Design]",
+              "DocumentMoniker": "G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\AddAccount.cs",
+              "RelativeDocumentMoniker": "AddAccount.cs",
+              "ToolTip": "G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\AddAccount.cs [Design]",
+              "RelativeToolTip": "AddAccount.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T14:49:39.018Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AddAuthor.cs [Design]",
+              "DocumentMoniker": "G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\AddAuthor.cs",
+              "RelativeDocumentMoniker": "AddAuthor.cs",
+              "ToolTip": "G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\AddAuthor.cs [Design]",
+              "RelativeToolTip": "AddAuthor.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T14:49:39.002Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Author.cs [Design]",
+              "DocumentMoniker": "G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\Author.cs",
+              "RelativeDocumentMoniker": "Author.cs",
+              "ToolTip": "G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\Author.cs [Design]",
+              "RelativeToolTip": "Author.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T14:49:38.955Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AddAccount.cs",
+              "DocumentMoniker": "G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\AddAccount.cs",
+              "RelativeDocumentMoniker": "AddAccount.cs",
+              "ToolTip": "G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\AddAccount.cs",
+              "RelativeToolTip": "AddAccount.cs",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAAwGUAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T14:49:39.009Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SignIn.cs [Design]",
+              "DocumentMoniker": "G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\SignIn.cs",
+              "RelativeDocumentMoniker": "SignIn.cs",
+              "ToolTip": "G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\SignIn.cs [Design]",
+              "RelativeToolTip": "SignIn.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T14:49:17.482Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Home.cs [Design]",
+              "DocumentMoniker": "G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\Home.cs",
+              "RelativeDocumentMoniker": "Home.cs",
+              "ToolTip": "G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\Home.cs [Design]",
+              "RelativeToolTip": "Home.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T14:49:39.112Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BookDetails.cs [Design]",
+              "DocumentMoniker": "G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\BookDetails.cs",
+              "RelativeDocumentMoniker": "BookDetails.cs",
+              "ToolTip": "G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\BookDetails.cs [Design]",
+              "RelativeToolTip": "BookDetails.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T14:53:44.284Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Membership.cs [Design]",
+              "DocumentMoniker": "G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\Membership.cs",
+              "RelativeDocumentMoniker": "Membership.cs",
+              "ToolTip": "G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\Membership.cs [Design]",
+              "RelativeToolTip": "Membership.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T14:49:17.513Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "SignUp.cs [Design]",
+              "DocumentMoniker": "G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\SignUp.cs",
+              "RelativeDocumentMoniker": "SignUp.cs",
+              "ToolTip": "G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\SignUp.cs [Design]",
+              "RelativeToolTip": "SignUp.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T14:49:17.47Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AddBook.cs [Design]",
+              "DocumentMoniker": "G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\AddBook.cs",
+              "RelativeDocumentMoniker": "AddBook.cs",
+              "ToolTip": "G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\AddBook.cs [Design]",
+              "RelativeToolTip": "AddBook.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T14:49:38.984Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SignUp.cs",
+              "DocumentMoniker": "G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\SignUp.cs",
+              "RelativeDocumentMoniker": "SignUp.cs",
+              "ToolTip": "G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\SignUp.cs",
+              "RelativeToolTip": "SignUp.cs",
+              "ViewState": "AgIAAG8AAAAAAAAAAAAYwIIAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T14:49:17.464Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UpdateAccount.cs [Design]",
+              "DocumentMoniker": "G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\UpdateAccount.cs",
+              "RelativeDocumentMoniker": "UpdateAccount.cs",
+              "ToolTip": "G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\UpdateAccount.cs [Design]",
+              "RelativeToolTip": "UpdateAccount.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T14:49:17.454Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "UpdateAccount.cs",
+              "DocumentMoniker": "G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\UpdateAccount.cs",
+              "RelativeDocumentMoniker": "UpdateAccount.cs",
+              "ToolTip": "G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\UpdateAccount.cs",
+              "RelativeToolTip": "UpdateAccount.cs",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAjwCoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T14:49:17.449Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "UpdateAuthor.cs [Design]",
+              "DocumentMoniker": "G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\UpdateAuthor.cs",
+              "RelativeDocumentMoniker": "UpdateAuthor.cs",
+              "ToolTip": "G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\UpdateAuthor.cs [Design]",
+              "RelativeToolTip": "UpdateAuthor.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T14:49:17.436Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "UpdateBook.cs [Design]",
+              "DocumentMoniker": "G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\UpdateBook.cs",
+              "RelativeDocumentMoniker": "UpdateBook.cs",
+              "ToolTip": "G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\UpdateBook.cs [Design]",
+              "RelativeToolTip": "UpdateBook.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T14:49:17.252Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "SignIn.cs",
+              "DocumentMoniker": "G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\SignIn.cs",
+              "RelativeDocumentMoniker": "SignIn.cs",
+              "ToolTip": "G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\SignIn.cs",
+              "RelativeToolTip": "SignIn.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAjwCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T14:49:17.477Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Reserve.cs",
+              "DocumentMoniker": "G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\Reserve.cs",
+              "RelativeDocumentMoniker": "Reserve.cs",
+              "ToolTip": "G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\Reserve.cs",
+              "RelativeToolTip": "Reserve.cs",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAAAE0AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-06-03T14:49:17.489Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Reserve.cs [Design]",
+              "DocumentMoniker": "G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\Reserve.cs",
+              "RelativeDocumentMoniker": "Reserve.cs",
+              "ToolTip": "C:\\Users\\sshmw\\VisualStudio\\Library Management System (Final project)\\Reserve.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-06-03T14:49:17.495Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "MyAcc.cs",
+              "DocumentMoniker": "G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\MyAcc.cs",
+              "RelativeDocumentMoniker": "MyAcc.cs",
+              "ToolTip": "G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\MyAcc.cs",
+              "RelativeToolTip": "MyAcc.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAqwEIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-06-03T14:49:17.5Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "MyAcc.cs [Design]",
+              "DocumentMoniker": "G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\MyAcc.cs",
+              "RelativeDocumentMoniker": "MyAcc.cs",
+              "ToolTip": "C:\\Users\\sshmw\\VisualStudio\\Library Management System (Final project)\\MyAcc.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-06-03T14:49:17.506Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Inventory.cs [Design]",
+              "DocumentMoniker": "G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\Inventory.cs",
+              "RelativeDocumentMoniker": "Inventory.cs",
+              "ToolTip": "C:\\Users\\sshmw\\VisualStudio\\Library Management System (Final project)\\Inventory.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-06-03T14:49:17.521Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "DeleteBook.cs [Design]",
+              "DocumentMoniker": "G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\DeleteBook.cs",
+              "RelativeDocumentMoniker": "DeleteBook.cs",
+              "ToolTip": "C:\\Users\\sshmw\\VisualStudio\\Library Management System (Final project)\\DeleteBook.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-06-03T14:49:17.531Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "DeleteAuthor.cs",
+              "DocumentMoniker": "G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\DeleteAuthor.cs",
+              "RelativeDocumentMoniker": "DeleteAuthor.cs",
+              "ToolTip": "G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\DeleteAuthor.cs",
+              "RelativeToolTip": "DeleteAuthor.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-06-03T14:49:17.538Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "DeleteAuthor.cs [Design]",
+              "DocumentMoniker": "G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\DeleteAuthor.cs",
+              "RelativeDocumentMoniker": "DeleteAuthor.cs",
+              "ToolTip": "C:\\Users\\sshmw\\VisualStudio\\Library Management System (Final project)\\DeleteAuthor.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-06-03T14:49:17.545Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "DeleteAccount.cs",
+              "DocumentMoniker": "G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\DeleteAccount.cs",
+              "RelativeDocumentMoniker": "DeleteAccount.cs",
+              "ToolTip": "G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\DeleteAccount.cs",
+              "RelativeToolTip": "DeleteAccount.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAwwFMAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-06-03T14:49:17.551Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "DeleteAccount.cs [Design]",
+              "DocumentMoniker": "G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\DeleteAccount.cs",
+              "RelativeDocumentMoniker": "DeleteAccount.cs",
+              "ToolTip": "C:\\Users\\sshmw\\VisualStudio\\Library Management System (Final project)\\DeleteAccount.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-06-03T14:49:17.558Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "CardPay.cs",
+              "DocumentMoniker": "G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\CardPay.cs",
+              "RelativeDocumentMoniker": "CardPay.cs",
+              "ToolTip": "G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\CardPay.cs",
+              "RelativeToolTip": "CardPay.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAuwBgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-06-03T14:49:17.565Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "CardPay.cs [Design]",
+              "DocumentMoniker": "G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\CardPay.cs",
+              "RelativeDocumentMoniker": "CardPay.cs",
+              "ToolTip": "C:\\Users\\sshmw\\VisualStudio\\Library Management System (Final project)\\CardPay.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-06-03T14:49:17.571Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Admin.cs [Design]",
+              "DocumentMoniker": "G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\Admin.cs",
+              "RelativeDocumentMoniker": "Admin.cs",
+              "ToolTip": "C:\\Users\\sshmw\\VisualStudio\\Library Management System (Final project)\\Admin.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-06-03T14:49:38.965Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "AddBook.cs",
+              "DocumentMoniker": "G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\AddBook.cs",
+              "RelativeDocumentMoniker": "AddBook.cs",
+              "ToolTip": "G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\AddBook.cs",
+              "RelativeToolTip": "AddBook.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAwwEcAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T14:49:38.977Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AddAuthor.cs",
+              "DocumentMoniker": "G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\AddAuthor.cs",
+              "RelativeDocumentMoniker": "AddAuthor.cs",
+              "ToolTip": "G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\AddAuthor.cs",
+              "RelativeToolTip": "AddAuthor.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAACgAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T14:49:38.993Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Fines.cs",
+              "DocumentMoniker": "G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\Fines.cs",
+              "RelativeDocumentMoniker": "Fines.cs",
+              "ToolTip": "G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\Fines.cs",
+              "RelativeToolTip": "Fines.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAAEYAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-06-03T14:49:39.03Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Fines.cs [Design]",
+              "DocumentMoniker": "G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\Fines.cs",
+              "RelativeDocumentMoniker": "Fines.cs",
+              "ToolTip": "C:\\Users\\sshmw\\VisualStudio\\Library Management System (Final project)\\Fines.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-06-03T14:49:39.036Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "MyReservations.cs",
+              "DocumentMoniker": "G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\MyReservations.cs",
+              "RelativeDocumentMoniker": "MyReservations.cs",
+              "ToolTip": "G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\MyReservations.cs",
+              "RelativeToolTip": "MyReservations.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAvwFkAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-06-03T14:49:39.046Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "MyReservations.cs [Design]",
+              "DocumentMoniker": "G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\MyReservations.cs",
+              "RelativeDocumentMoniker": "MyReservations.cs",
+              "ToolTip": "C:\\Users\\sshmw\\VisualStudio\\Library Management System (Final project)\\MyReservations.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T14:49:39.06Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Help.cs [Design]",
+              "DocumentMoniker": "G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\Help.cs",
+              "RelativeDocumentMoniker": "Help.cs",
+              "ToolTip": "C:\\Users\\sshmw\\VisualStudio\\Library Management System (Final project)\\Help.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-06-03T14:49:39.073Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Home.cs",
+              "DocumentMoniker": "G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\Home.cs",
+              "RelativeDocumentMoniker": "Home.cs",
+              "ToolTip": "G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\Home.cs",
+              "RelativeToolTip": "Home.cs",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAvwG8AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T14:49:39.083Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "accType.cs [Design]",
+              "DocumentMoniker": "G:\\My Drive\\Student\\CSE 24.3F\\Final Project\\Library Management System\\accType.cs",
+              "RelativeDocumentMoniker": "accType.cs",
+              "ToolTip": "C:\\Users\\sshmw\\VisualStudio\\Library Management System (Final project)\\accType.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-06-03T14:49:39.216Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
